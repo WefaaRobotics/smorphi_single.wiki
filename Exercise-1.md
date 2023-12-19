@@ -1,7 +1,7 @@
 ## Items needed:
 * Smorphi kit, which includes the assembly manual and toolbox
 * An Android smartphone or tablet
-* An M3 hex head screwdriver (optional. An M3 hex Allen key is provided in the toolbox within the Smorphi mini /Smorphi <sup>2</sup> kit)
+* An M3 hex head screwdriver (optional. An M3 hex Allen key is provided in the toolbox within the Smorphi kit)
 
 ## Objectives of exercise:
 1. Assemble your Smorphi mini / Smorphi <sup>2</sup>
