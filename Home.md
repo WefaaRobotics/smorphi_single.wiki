@@ -5,12 +5,10 @@ Thank you all for visiting the Smorphi Wiki. This page aims to be a one stop pag
 # Smorphi Assembly Manual
 Build your robot using our Assembly Manual now!
 
-### Click the link below to view/download Smorphi Mini Assembly Manual
+### Click the link below to view/download Smorphi Assembly Manual
 
-[Smorphi Mini Assembly Manual](https://github.com/WefaaRobotics/smorphi-assembly-manual/blob/main/Smorphi%20Assembly%20Manual/2022_11_23_Assembly_manual_smorphi_mini_latest.pdf)
+[Smorphi Assembly Manual](https://github.com/WefaaRobotics/smorphi-assembly-manual/blob/main/Smorphi%20Assembly%20Manual/2022_11_23_Assembly_manual_smorphi_mini_latest.pdf)
 
-### Click the link below to view/download Smorphi <sup>2</sup> Assembly Manual
-[Smorphi <sup>2</sup> Assembly Manual](https://github.com/WefaaRobotics/smorphi-assembly-manual/blob/main/Smorphi%20Assembly%20Manual/2023_05_11_Assembly_manual_smorphi2_edited_edited.pdf)
 
 # Smorphi App
 
