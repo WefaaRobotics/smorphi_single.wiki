@@ -1,6 +1,6 @@
 # Welcome to the Smorphi wiki!
 
-Thank you all for visiting the Smorphi Wiki. This page aims to be a one stop page for all Smorphi related information and updates. 
+All information / updates related to the smorphi robot could be found here.
 
 # Smorphi Assembly Manual
 Build your robot using our Assembly Manual now!
