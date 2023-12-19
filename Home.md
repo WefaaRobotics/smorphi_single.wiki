@@ -18,7 +18,7 @@ Please download the app from our [Smorphi App Github](https://github.com/WefaaRo
 
 # Robot exercises
 
-There are many things you can do with your Smorphi robot. Do explore some of the [exercises](https://github.com/WefaaRobotics/smorphi-single/wiki/Robot-Exercises) to access some mini projects and tasks you can do with your Smorphi.
+There are many things you can do with your Smorphi robot. Do explore some of the [exercises](https://github.com/WefaaRobotics/smorphi_single/wiki/Robot-Exercises) to access some mini projects and tasks you can do with your Smorphi.
 
 #  Smorphi Datasheet
 Want to know more about the specifications of the robot? The [datasheet](https://github.com/WefaaRobotics/Smorphi/wiki/Smorphi-Datasheet) provides information on the masterboard and slaveboard used in the robot.
