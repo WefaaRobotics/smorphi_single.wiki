@@ -4,8 +4,8 @@
 * An M3 hex head screwdriver (optional. An M3 hex Allen key is provided in the toolbox within the Smorphi kit)
 
 ## Objectives of exercise:
-1. Assemble your Smorphi mini / Smorphi <sup>2</sup>
-2. Set up your Smorphi mini / Smorphi <sup>2</sup> for teleoperation
+1. Assemble your Smorphi robot 
+2. Set up your Smorphi robot for teleoperation
 3. Learn about the different basic components that make up a robot
 
 
