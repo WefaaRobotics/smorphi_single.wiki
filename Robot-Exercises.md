@@ -1,6 +1,6 @@
 ## List of Robot exercises:
 
-### [Exercise 1 - Putting your robot together](https://github.com/WefaaRobotics/smorphi_single/wiki/Exercise-1)
+### [Setup \ Control guide for smorphi robot](https://github.com/WefaaRobotics/smorphi_single/wiki/Setup-%5C-Control-guide-for-Smorphi-robot)
 Assemble your robot and link your robot to its control app for a quick start.
 
 ### [Exercise 2 - Setting up your Smorphi for coding](https://github.com/WefaaRobotics/smorphi_single/wiki/Exercise-2)
