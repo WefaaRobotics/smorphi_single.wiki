@@ -1,6 +1,6 @@
 ## List of Robot exercises:
 
-### [Hardware setup \ Bluetooth tele-op control guide for Smorphi robot](https://github.com/WefaaRobotics/smorphi_single/wiki/Setup-%5C-Control-guide-for-Smorphi-robot)
+### [Hardware setup \ Control guide for Smorphi robot](https://github.com/WefaaRobotics/smorphi_single/wiki/Setup-%5C-Control-guide-for-Smorphi-robot)
 Assemble your robot and link your robot to its control app for a quick start.
 
 ### [Software setup guide for Smorphi robot](https://github.com/WefaaRobotics/smorphi_single/wiki/Exercise-2)
