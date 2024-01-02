@@ -16,7 +16,7 @@ Please download the app from our [Smorphi App Github](https://github.com/WefaaRo
 
 # Robot setup guide
 
-There are many things you can do with your Smorphi robot. The [setup guide](https://github.com/WefaaRobotics/smorphi_single/wiki/Robot-Exercises) plains about setting up the hardware and software for your smorphi.
+There are many things you can do with your Smorphi robot. The [setup guide](https://github.com/WefaaRobotics/smorphi_single/wiki/Robot-Exercises) explains about setting up the hardware and software for your smorphi.
 
 #  Smorphi Datasheet
 Want to know more about the specifications of the robot? The [datasheet](https://github.com/WefaaRobotics/Smorphi/wiki/Smorphi-Datasheet) provides information on the masterboard and slaveboard used in the robot.
